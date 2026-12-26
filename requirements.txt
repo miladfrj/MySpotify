@@ -1,0 +1,13 @@
+aiogram>=3.29,<4
+aiohttp-socks>=0.10,<1
+httpx>=0.28,<1
+SQLAlchemy>=2.0,<2.1
+aiosqlite>=0.21,<1
+alembic>=1.15,<2
+APScheduler>=3.11,<4
+pydantic-settings>=2.8,<3
+cryptography>=44
+filelock>=3.17,<4
+mutagen>=1.47,<2
+rapidfuzz>=3.12,<4
+tzdata
